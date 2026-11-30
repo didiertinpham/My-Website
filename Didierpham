@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Work with Didier Pham of the Ben D'Ovidio Group at Sutton Centre Realty. Explore condos, half-duplexes, and home buying or selling across Burnaby and Greater Vancouver" content="width=device-width, initial-scale=1.0">
+    <title>Didier Pham | Burnaby Real Estate</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#0b192c',
+                            900: '#060d19',
+                            950: '#03070d'
+                        },
+                        gold: {
+                            400: '#f1c40f',
+                            500: '#d4af37',
+                            600: '#b89228'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f39c12, #f1c40f, #d4af37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #d4af37 0%, #b89228 100%);
+        }
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #e5bf47 0%, #c9a337 100%);
+        }
+        .glass-card {
+            background: rgba(11, 25, 44, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-gold-500 selection:text-navy-900">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-gold-500 text-navy-950 px-3 sm:px-4 py-2 text-xs md:text-sm font-semibold text-center flex flex-wrap items-center justify-center gap-x-2 gap-y-1 shadow-md">
+        <span class="bg-navy-900 text-gold-400 text-[11px] sm:text-xs px-2 py-0.5 rounded-full font-bold uppercase tracking-wider shrink-0">BURNABY REAL ESTATE</span>
+        <span>Buying or selling near Metrotown, Brentwood, or Edmonds? Request Your Custom Strategy</span>
+        <a href="#valuation-tool" class="underline font-extrabold hover:text-white transition whitespace-nowrap">Free Home Evaluation &rarr;</a>
+    </div>
+
+    <!-- MAIN NAVIGATION MENU-->
+    <nav class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Brand Logos -->
+                <a href="#" class="flex items-center space-x-3 md:space-x-4">
+                    <div class="flex flex-col">
+                        <span class="text-lg md:text-2xl font-bold tracking-tight text-white font-serif">Didier Pham</span>
+                        <span class="text-xs md:text-base text-gold-500 font-medium">Burnaby Realtor®</span>                    
+                    </div>
+
+                    <div class="h-8 w-[2px] bg-slate-600 hidden sm:block"></div>
+                    <img src="https://lh3.googleusercontent.com/d/1y0Hwqczn4IFcwc0gSQViZ6xSBxdU8Cm_" alt="Didier Pham Burnaby Real Estate Agent" class="inline-block h-14 sm:h-16 object-contain shrink-0">
+                </a>
+
+                <!-- MENU Links -->
+                <div class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#home" class="text-slate-300 hover:text-gold-400 transition">Home</a>
+                    <a href="#valuation-tool" class="text-slate-300 hover:text-gold-400 transition">Property Search</a>
+                    <a href="#about" class="text-slate-300 hover:text-gold-400 transition">About Didier</a>
+                    <a href="#neighborhoods" class="text-slate-300 hover:text-gold-400 transition">Burnaby Insights</a>
+                </div>
+                    
+                <a href="#contact" class="bg-gold-gradient text-navy-950 font-bold px-3 py-1.5 lg:px-4 lg:py-2 xl:px-5 xl:py-2.5 text-xs lg:text-sm xl:text-base rounded-lg shadow-lg hover:shadow-gold-500/20 transition flex items-center gap-1.5 lg:gap-2 whitespace-nowrap shrink-0">
+                    <i class="fa-solid fa-phone text-[11px] lg:text-xs xl:text-sm"></i>
+                    <span>CONTACT DIDIER</span>
+                </a>
+                <!-- Mobile Menu Button -->
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative flex items-center justify-center py-10 sm:py-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=2000&q=80" alt="Metrotown Burnaby skyline real estate market" class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-900/90 to-navy-950/80"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-gold-500/10 via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center space-y-6">
+
+            <!-- Team Badge Header -->
+            <div class="text-center -mb-2">
+                <img src="https://lh3.googleusercontent.com/d/1T27vFlrv6XYNJgKz-6DobZYaBR8AGdaD=s800" alt="Ben D'Ovidio Group logo - Sutton Centre Realty Burnaby Real Estate" class="inline-block h-20 sm:h-28 w-auto object-contain">
+            </div>
+
+                <!-- Main Headline -->
+               <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white font-serif leading-tight tracking-tight">
+    <span class="gold-gradient-text inline-block mt-3 pb-2 leading-none text-5xl sm:text-7xl lg:text-8xl">Burnaby</span><br> 
+    & Greater Vancouver <span class="gold-gradient-text inline-block pb-1">Real Estate</span>
+</h1>
+
+                <!-- Subheadline -->
+                <p class="text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
+                    Dedicated representation for buyers, sellers, and investors across Burnaby, Vancouver, Lower Mainland. Backed by the trusted track record of the<br>
+                    <strong class="font-medium text-white">Ben D'Ovidio Group</strong>
+                </p>
+                <div class="flex flex-row items-stretch justify-center gap-2 sm:gap-4 pt-4 w-full max-w-3xl mx-auto px-2 sm:px-0">
+    <a href="#valuation-tool" class="flex-1 min-w-0 bg-gold-gradient text-navy-950 font-bold text-xs xs:text-sm sm:text-base md:text-lg px-3 py-3 sm:px-6 md:px-8 sm:py-4 rounded-xl shadow-2xl hover:scale-105 transition transform flex items-center justify-center gap-1.5 sm:gap-3 group text-center leading-tight">
+        <i class="fa-solid fa-calculator text-navy-900 shrink-0"></i>
+        <span>What's Your Home Worth?</span>
+        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition shrink-0 hidden sm:inline-block"></i>
+    </a>
+    <button type="button" onclick="document.getElementById('vip-radar-tool').scrollIntoView({ behavior: 'smooth', block: 'center' })" class="flex-1 min-w-0 bg-navy-800/80 hover:bg-navy-800 text-white font-semibold text-xs xs:text-sm sm:text-base md:text-lg px-3 py-3 sm:px-6 md:px-8 sm:py-4 rounded-xl border border-slate-700 hover:border-gold-500/50 backdrop-blur-md transition flex items-center justify-center gap-1.5 sm:gap-3 text-center leading-tight">
+        <i class="fa-solid fa-key text-gold-500 shrink-0"></i>
+        <span>Browse Burnaby Homes &amp; More</span>
+    </button>
+</div>
+        </div>
+    </section>
+
+
+    <!-- REVIEWS -->
+    <section>
+        <div class="sk-ww-google-reviews" data-embed-id="25728768"></div>
+        
+        <script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>
+    </section>
+
+
+    <!-- PERSONAL & TEAM AUTHORITY SECTION -->
+    <!-- ABOUT SECTION (Balanced Layout + Tightened SEO Bio) -->
+    <section id="about" class="py-16 sm:py-20 bg-slate-950 relative border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            
+            <!-- Top Balanced Grid: Left Photo + Contact Card | Right Bio + CTA Buttons -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+                
+                <!-- Left Column (5 cols): Photo Card + Office Contact Card -->
+                <div class="lg:col-span-5 flex flex-col justify-between gap-4 w-full max-w-md mx-auto lg:max-w-none">
+                    
+                    <div class="space-y-3">
+                        <!-- Badge locked directly above the photo -->
+                        <div class="flex items-center justify-center lg:justify-start space-x-2 text-gold-400 font-semibold text-xs sm:text-sm tracking-widest uppercase">
+                            <i class="fa-solid fa-award"></i>
+                            <span>About Didier</span>
+                        </div>
+
+                        <div class="relative z-10 rounded-2xl overflow-hidden border border-gold-500/30 bg-navy-900 shadow-2xl p-3">
+                            <div class="relative aspect-[4/4.3] w-full rounded-xl overflow-hidden bg-slate-900">
+                                <img src="https://lh3.googleusercontent.com/d/1botK3cdQuqF0m6DKDQleHe6mvbCbOim_" alt="Didier Pham - Burnaby REALTOR" class="w-full h-full object-cover object-top">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                
+                                <div class="absolute bottom-3 left-3 right-3 bg-navy-900/90 backdrop-blur-md p-3.5 rounded-lg border border-gold-500/20 shadow-lg">
+                                    <p class="text-lg sm:text-xl font-bold text-white">Didier Pham</p>
+                                    <p class="text-[11px] sm:text-xs text-gold-400 font-semibold uppercase tracking-wider">Burnaby and Greater Vancouver Real Estate Agent</p>
+                                </div>
+                            </div>
+
+                            <!-- Team & Brokerage Badges -->
+                     <div class="mt-3 grid grid-cols-2 gap-2.5 pt-3 border-t border-slate-800 text-center">
+    <div class="bg-navy-950 p-2.5 rounded-lg border border-slate-800 flex flex-col justify-center">
+        <span class="text-[10px] text-slate-400 uppercase font-bold tracking-wider block">Team</span>
+        <span class="text-xs sm:text-sm font-extrabold text-gold-400 mt-0.5 leading-tight">BEN D'OVIDIO GROUP</span>
+    </div>
+    <div class="bg-navy-950 p-2.5 rounded-lg border border-slate-800 flex flex-col justify-center">
+        <span class="text-[10px] text-slate-400 uppercase font-bold tracking-wider block">Brokerage</span>
+        <span class="text-xs sm:text-sm font-extrabold text-white mt-0.5 leading-tight">SUTTON CENTRE REALTY</span>
+    </div>
+    <a href="tel:6723803347" class="col-span-2 w-full justify-center bg-slate-800 hover:bg-slate-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 sm:py-3 rounded-lg border border-slate-700 transition flex items-center whitespace-nowrap">
+        <i class="fa-solid fa-phone text-gold-400 mr-2"></i> CONTACT DIDIER
+    </a>
+</div>
+                            
+                        </div>
+                    </div>
+
+                    <!-- Direct Office Contact Details Card -->
+                 
+
+                </div>
+
+                <!-- Right Column (7 cols): Tightened SEO Bio + Equal CTA Buttons -->
+                <div class="lg:col-span-7 flex flex-col justify-between space-y-6 lg:pt-8">
+                    <div class="space-y-5">
+                        <h2 class="text-3xl sm:text-4xl font-bold text-white font-serif leading-snug text-center lg:text-left">
+                            About Didier Pham<br>
+                            <span class="gold-gradient-text">Burnaby & Greater Vancouver Real Estate Agent</span>
+                        </h2>
+
+                        <div class="space-y-4 text-slate-300 leading-relaxed font-light text-sm sm:text-base">
+                            <p>
+                                Buying or selling real estate in Burnaby and Greater Vancouver requires hyper-local market insight and data-driven strategy. As a Burnaby REALTOR® with the <strong class="text-white font-medium">Ben D'Ovidio Group at Sutton Centre Realty</strong>, Didier Pham combines thorough market research with targeted digital marketing to help buyers and sellers maximize value across <strong class="text-white font-medium">Brentwood, Metrotown, Central Park, Lougheed, and the Edmonds SkyTrain corridors</strong>.
+                            </p>
+                            <p>
+                                Having called Burnaby home since moving from Montreal—with early roots in Orange County, California—Didier brings an adaptable, big-picture perspective to Greater Vancouver real estate. A dedicated husband and father to a four-year-old son, he brings the same meticulous attention to detail to client negotiations and pricing strategy as he does to market analytics, aviation, and automotive mechanics. Ready to buy, sell, or invest in Burnaby? Let’s build your strategy.
+                            </p>
+                    </div>
+                </div>
+
+                
+                </div>
+
+            </div>
+
+            <!-- Full-Width 4-Column Feature Bar -->
+            
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+        <!-- INTERACTIVE 3-STEP HOME VALUATION TOOL -->
+    
+        <section id="valuation-tool" class="py-6 bg-navy-900 relative border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-10">
+                <span class="bg-gold-500/10 text-gold-400 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider border border-gold-500/20">
+                    Free Home Evaluation
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white font-serif">What Is Your Property Worth?</h2>
+                <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
+                    Burnaby and Greater Vancouver Real Estate
+                </p>
+            </div>
+
+
+            
+                    <!-- Multi-Step Valuation Card -->
+                
+        <!-- Main Container -->
+        <div id="home-evaluation-tool" class="w-full bg-slate-950 border border-gold-500/30 rounded-2xl p-6 sm:p-10 shadow-2xl relative">
+            <!-- Step Indicators -->
+            <div class="grid grid-cols-3 gap-2 mb-8 border-b border-slate-800 pb-4">
+                <div id="step-indicator-1" class="flex items-center space-x-2 text-gold-400 font-bold text-xs sm:text-sm">
+                    <span id="step-num-1" class="w-7 h-7 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs font-bold shrink-0">1</span>
+                    <span>Property &amp; Location</span>
+                </div>
+                <div id="step-indicator-2" class="flex items-center space-x-2 text-slate-500 font-medium text-xs sm:text-sm">
+                    <span id="step-num-2" class="w-7 h-7 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0">2</span>
+                    <span>Details &amp; Specs</span>
+                </div>
+                <div id="step-indicator-3" class="flex items-center space-x-2 text-slate-500 font-medium text-xs sm:text-sm">
+                    <span id="step-num-3" class="w-7 h-7 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0">3</span>
+                    <span>Your Contact Info</span>
+                </div>
+            </div>
+
+            <!-- Evaluation Form -->
+            <form id="valuationForm" novalidate>
+                
+                <!-- STEP 1: Property & Location -->
+                <div id="form-step-1" class="space-y-6">
+                    <div class="field-wrapper relative">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Property Address *</label>
+                        <input type="text" id="propAddress" name="Property Address" required data-error="Please enter the property address." placeholder="e.g. 1234 Central Blvd, Burnaby" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Property Type *</label>
+                            <select id="propType" name="Property Type" required data-error="Select a property type." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select type...</option>
+                                <option value="Condo">Condo / Apartment</option>
+                                <option value="Townhome">Townhome / Rowhouse</option>
+                                <option value="Multiplex">Half-Duplex / Multiplex</option>
+                                <option value="Detached">Detached Single Family Home</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Greater Vancouver Neighborhood *</label>
+                            <select id="subArea" name="Greater Vancouver Neighborhood" required data-error="Select a neighborhood." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select neighborhood...</option>
+                                <option value="Burnaby - Brentwood">Burnaby (Brentwood)</option>
+                                <option value="Burnaby - Metrotown">Burnaby (Metrotown)</option>
+                                <option value="Burnaby - Lougheed">Burnaby (Lougheed)</option>
+                                <option value="Burnaby - Edmonds / Highgate">Burnaby (Edmonds / Highgate)</option>
+                                <option value="Burnaby - North / Heights">Burnaby (North / Heights)</option>
+                                <option value="Vancouver">Vancouver</option>
+                                <option value="New Westminster">New Westminster</option>
+                                <option value="Coquitlam">Coquitlam</option>
+                                <option value="Richmond">Richmond</option>
+                                <option value="Other">Other Greater Vancouver Area</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="goToStep(2)" class="w-full bg-gold-gradient text-navy-950 font-bold py-4 rounded-xl shadow-lg hover:opacity-95 transition flex items-center justify-center space-x-2">
+                        <span>Next: Details &amp; Specs</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- STEP 2: Details & Specs -->
+                <div id="form-step-2" class="space-y-6 hidden">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Bedrooms *</label>
+                            <select id="bedrooms" name="Bedrooms" required data-error="Select bedrooms." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select...</option>
+                                <option value="1">1 Bedroom</option>
+                                <option value="2">2 Bedrooms</option>
+                                <option value="3">3 Bedrooms</option>
+                                <option value="4">4 Bedrooms</option>
+                                <option value="5">5 Bedrooms</option>
+                                <option value="6">6 Bedrooms</option>
+                                <option value="7">7 Bedrooms</option>
+                                <option value="8">8 Bedrooms</option>
+                                <option value="9">9 Bedrooms</option>
+                                <option value="10">10 Bedrooms</option>
+                                <option value="11">11 Bedrooms</option>
+                                <option value="12">12 Bedrooms</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Bathrooms *</label>
+                            <select id="bathrooms" name="Bathrooms" required data-error="Select bathrooms." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select...</option>
+                                <option value="1">1 Bathroom</option>
+                                <option value="2">2 Bathrooms</option>
+                                <option value="3">3 Bathrooms</option>
+                                <option value="4+">4 Bathrooms</option>
+                                <option value="5">5 Bathrooms</option>
+                                <option value="6">6 Bathrooms</option>
+                                <option value="7">7 Bathrooms</option>
+                                <option value="8">8 Bathrooms</option>
+                                <option value="9">9 Bathrooms</option>
+                                <option value="10">10 Bathrooms</option>
+                                <option value="11">11 Bathrooms</option>
+                                <option value="12">12 Bathrooms</option>
+
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Condition / Upgrades *</label>
+                            <select id="condition" name="Condition / Upgrades" required data-error="Select condition." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select...</option>
+                                <option value="Fully Renovated">Fully Renovated</option>
+                                <option value="Partially Updated">Partially Updated</option>
+                                <option value="Original Condition">Original Condition</option>
+                                <option value="New / Presale">New / Presale</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Year Built (Approx.)</label>
+                            <input type="number" id="yearBuilt" name="Year Built" placeholder="e.g. 2018" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+
+                        <div class="field-wrapper relative sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Approximate Square Footage</label>
+                            <input type="number" id="squareFeet" name="Square Feet" placeholder="e.g. 1150" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                    <div class="flex space-x-3">
+                        <button type="button" onclick="goToStep(1)" class="w-1/3 bg-slate-800 text-slate-300 font-semibold py-4 rounded-xl hover:bg-slate-700 transition">Back</button>
+                        <button type="button" onclick="goToStep(3)" class="w-2/3 bg-gold-gradient text-navy-950 font-bold py-4 rounded-xl shadow-lg hover:opacity-95 transition flex items-center justify-center space-x-2">
+                            <span>Next: Contact Details</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 3: Contact & Submit -->
+                <div id="form-step-3" class="space-y-6 hidden">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Purpose for Request *</label>
+                            <select id="purposeRequest" name="Purpose for Request" required data-error="Select purpose." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                    <option value="Want to sell ASAP">Want to sell ASAP</option>
+                                    <option value="Thinking about selling">Thinking about selling</option>
+                                    <option value="Want to sell and then buy">Want to sell and then buy</option>
+                                    <option value="Want to refinance">Want to refinance</option>
+                                    <option value="Helping a friend">Helping a friend</option>
+                                    <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Looking to Sell? *</label>
+                            <select id="lookingToSell" name="Looking to Sell" required data-error="Select timeline." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                    <option value="" disabled selected>Select...</option>
+                                    <option value="Within 1 month">Within 1 month</option>
+                                    <option value="Need 3 months">Need 3 months</option>
+                                    <option value="Need 6 months">Need 6 months</option>
+                                    <option value="Need 12 months">Need 12 months</option>
+                                    <option value="1 year or more">More than a year</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Realtor Status *</label>
+                            <select id="realtorStatus" name="Realtor Status" required data-error="Select realtor status." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                    <option value="" disabled selected>Select status...</option>
+                                    <option value="I already have a realtor">I already have a realtor</option>
+                                    <option value="I don't have a realtor yet">I don't have a realtor yet</option>
+                                    <option value="I'm interviewing realtors">I'm interviewing realtors</option>
+                                    <option value="I am a realtor">I am a realtor</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Full Name *</label>
+                            <input type="text" id="clientName" name="Client Full Name" required data-error="Please enter your name." placeholder="Your Name" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Email Address *</label>
+                            <input type="email" id="clientEmail" name="Client Email" required data-error="Enter a valid email." placeholder="yourname@domain.com" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+
+                        <div class="field-wrapper relative sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Phone Number *</label>
+                            <input type="tel" id="clientPhone" name="Client Phone" required data-error="Enter your phone number." placeholder="(604) 555-0199" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                        <div class="field-wrapper relative pt-1">
+                            <label class="flex items-start space-x-2.5 cursor-pointer text-xs text-slate-300 leading-snug">
+                                <input type="checkbox" name="Consent Given" value="Yes" required data-error="You must check this box to consent." class="mt-0.5 accent-amber-500 rounded">
+                                <span>I consent to being contacted for my free home evaluation *</span>
+                            </label>
+                        </div>
+
+                    <div class="flex space-x-3">
+                        <button type="button" onclick="goToStep(2)" class="w-1/3 bg-slate-800 text-slate-300 font-semibold py-4 rounded-xl hover:bg-slate-700 transition">Back</button>
+                        <button type="submit" id="valuationSubmitBtn" class="w-2/3 bg-gold-gradient text-navy-950 font-extrabold py-4 rounded-xl shadow-xl hover:opacity-95 transition flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Get My Free Home Evaluation</span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Evaluation Phone Call Confirmation Modal (Pop-up) -->
+        <div id="evaluationModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
+            <div class="bg-slate-900 border border-gold-500/40 rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl text-center space-y-6 relative">
+                <div class="w-16 h-16 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto text-2xl border border-emerald-500/40">
+                    <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                
+                <div class="space-y-2">
+                    <h3 class="text-2xl font-bold text-white">Inquiry Received!</h3>
+                    <p class="text-slate-300 text-sm">
+                        Thank you, <span id="modal-client-name" class="text-gold-400 font-bold"></span>. You will receive a phone call shortly regarding your home evaluation inquiry for:
+                    </p>
+                    <p id="modal-client-address" class="text-base font-bold text-white bg-navy-900 p-3 rounded-lg border border-slate-800 mt-2 block"></p>
+                </div>
+
+                <div class="bg-navy-900/90 p-4 rounded-xl border border-gold-500/30 text-left space-y-2 text-xs text-slate-300">
+                    <p class="text-gold-400 font-bold uppercase tracking-wider">What Happens Next?</p>
+                    <p class="leading-relaxed">Didier Pham is preparing your comparative market report and will call you to discuss your property details and refine the exact evaluation.</p>
+                </div>
+
+                <button type="button" onclick="closeEvaluationModal()" class="w-full bg-gold-gradient text-navy-950 font-bold py-3.5 rounded-xl shadow-lg hover:opacity-95 transition">
+                    Got It
+                </button>
+            </div>
+        </div>
+
+    <!-- Custom Listings Alert -->
+    <section id="custom-home-search" class="py-20 bg-navy-950 relative border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center space-y-4 mb-10">
+                <span class="inline-block bg-gold-500/10 text-gold-400 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider border border-gold-500/20">
+                    Create a Custom Property Search
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white font-serif">Burnaby & Greater Vancouver Homes For Sale</h2>
+                <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
+                    Set your criteria and get new MLS listings sent straight to your inbox
+                </p>
+            </div>
+
+            <!-- VIP Buyer Radar (4-Step Wizard Matching Home Evaluation Style) -->
+        <div id="vip-radar-tool" class="w-full bg-slate-950 border border-gold-500/30 rounded-2xl p-6 sm:p-10 shadow-2xl relative">    <!-- 4-Step Progress Indicators -->
+            <div class="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-2 mb-8 border-b border-slate-800 pb-4">
+                <div id="vip-step-indicator-1" class="flex items-center space-x-2 text-gold-400 font-bold text-xs sm:text-sm">
+                    <span id="vip-step-num-1" class="w-7 h-7 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs font-bold shrink-0">1</span>
+                    <span>Area &amp; Type</span>
+                </div>
+                <div id="vip-step-indicator-2" class="flex items-center space-x-2 text-slate-500 font-medium text-xs sm:text-sm">
+                    <span id="vip-step-num-2" class="w-7 h-7 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0">2</span>
+                    <span>Size &amp; Layout</span>
+                </div>
+                <div id="vip-step-indicator-3" class="flex items-center space-x-2 text-slate-500 font-medium text-xs sm:text-sm">
+                    <span id="vip-step-num-3" class="w-7 h-7 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0">3</span>
+                    <span>Budget &amp; Plans</span>
+                </div>
+                <div id="vip-step-indicator-4" class="flex items-center space-x-2 text-slate-500 font-medium text-xs sm:text-sm">
+                    <span id="vip-step-num-4" class="w-7 h-7 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0">4</span>
+                    <span>Send Me Matching Homes</span>
+                </div>
+            </div>
+
+            <!-- Form Steps Container -->
+            <form id="vipRadarForm" novalidate>
+                
+                <!-- STEP 1: Area & Property Type -->
+                <div id="vip-form-step-1" class="space-y-6">
+                    <div class="field-wrapper relative">
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider">Preferred Burnaby &amp; Greater Vancouver Areas *</label>
+                            <span id="area-counter" class="text-xs text-gold-400 font-bold">0 / 4 selected</span>
+                        </div>
+                        <div id="area-checkbox-group" data-required-group="Please select at least 1 preferred area." class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 max-h-40 overflow-y-auto bg-navy-900 border border-slate-700 rounded-xl p-4 text-xs text-white">
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Burnaby - Brentwood" class="area-cb accent-amber-500"><span>Burnaby (Brentwood)</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Burnaby - Metrotown" class="area-cb accent-amber-500"><span>Burnaby (Metrotown)</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Burnaby - Lougheed / Burquitlam" class="area-cb accent-amber-500"><span>Burnaby (Lougheed)</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Burnaby - Edmonds / Highgate" class="area-cb accent-amber-500"><span>Burnaby (Edmonds)</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Burnaby - North / Heights" class="area-cb accent-amber-500"><span>Burnaby (North)</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Vancouver" class="area-cb accent-amber-500"><span>Vancouver</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="New Westminster" class="area-cb accent-amber-500"><span>New Westminster</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Coquitlam" class="area-cb accent-amber-500"><span>Coquitlam</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Port Coquitlam" class="area-cb accent-amber-500"><span>Port Coquitlam</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Port Moody" class="area-cb accent-amber-500"><span>Port Moody</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Richmond" class="area-cb accent-amber-500"><span>Richmond</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Surrey" class="area-cb accent-amber-500"><span>Surrey</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="North Vancouver" class="area-cb accent-amber-500"><span>North Vancouver</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="West Vancouver" class="area-cb accent-amber-500"><span>West Vancouver</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Delta" class="area-cb accent-amber-500"><span>Delta</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Langley" class="area-cb accent-amber-500"><span>Langley</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Maple Ridge" class="area-cb accent-amber-500"><span>Maple Ridge</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Pitt Meadows" class="area-cb accent-amber-500"><span>Pitt Meadows</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="White Rock" class="area-cb accent-amber-500"><span>White Rock</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Bowen Island / Lions Bay" class="area-cb accent-amber-500"><span>Bowen / Lions Bay</span></label>
+                            <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" name="Preferred Areas" value="Anmore / Belcarra" class="area-cb accent-amber-500"><span>Anmore / Belcarra</span></label>
+                        </div>
+                    </div>
+
+                    <div class="field-wrapper relative">
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Property Type *</label>
+                        <select name="Property Type" required data-error="Please select a property type." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                            <option value="" disabled selected>Select property type...</option>
+                            <option value="Condo / Apartment">Condo / Apartment</option>
+                            <option value="Townhome / Half-duplex">Townhome / Half-duplex</option>
+                            <option value="Detached Home">Detached Single Family Home</option>
+                            <option value="Multi-family">Multi-family</option>
+                        </select>
+                    </div>
+
+                    <button type="button" onclick="goToVipStep(2)" class="w-full bg-gold-gradient text-navy-950 font-bold py-4 rounded-xl shadow-lg hover:opacity-95 transition flex items-center justify-center space-x-2">
+                        <span>Size &amp; Layout</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- STEP 2: Size & Layout -->
+                <div id="vip-form-step-2" class="space-y-6 hidden">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Bedrooms *</label>
+                            <select name="Bedrooms" required data-error="Select bedrooms." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select...</option>
+                                <option value="1">1 Bedroom</option>
+                                <option value="2">2 Bedrooms</option>
+                                <option value="3">3 Bedrooms</option>
+                                <option value="4">4 Bedrooms</option>
+                                <option value="5">5 Bedrooms</option>
+                                <option value="6">6 Bedrooms</option>
+                                <option value="7">7 Bedrooms</option>
+                                <option value="8">8 Bedrooms</option>
+                                <option value="9">9 Bedrooms</option>
+                                <option value="10">10 Bedrooms</option>
+                                <option value="11">11 Bedrooms</option>
+                                <option value="12">12 Bedrooms</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Bathrooms *</label>
+                            <select name="Bathrooms" required data-error="Select bathrooms." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select...</option>
+                                <option value="1">1 Bathroom</option>
+                                <option value="2">2 Bathrooms</option>
+                                <option value="3">3 Bathrooms</option>
+                                <option value="4">4 Bathrooms</option>
+                                <option value="5">5 Bathrooms</option>
+                                <option value="6">6 Bathrooms</option>
+                                <option value="7">7 Bathrooms</option>
+                                <option value="8">8 Bathrooms</option>
+                                <option value="9">9 Bathrooms</option>
+                                <option value="10">10 Bathrooms</option>
+                                <option value="11">11 Bathrooms</option>
+                                <option value="12">12 Bathrooms</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Minimum Square Feet *</label>
+                            <input type="number" name="Square Footage Minimum" min="0" required data-error="Enter min square feet." placeholder="e.g. 750" class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Maximum Square Feet *</label>
+                            <input type="number" name="Square Footage Maximum" min="0" required data-error="Enter max square feet." placeholder="e.g. 1600" class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                    <div class="flex space-x-3">
+                        <button type="button" onclick="goToVipStep(1)" class="w-1/3 bg-slate-800 text-slate-300 font-semibold py-4 rounded-xl hover:bg-slate-700 transition">Back</button>
+                        <button type="button" onclick="goToVipStep(3)" class="w-2/3 bg-gold-gradient text-navy-950 font-bold py-4 rounded-xl shadow-lg hover:opacity-95 transition flex items-center justify-center space-x-2">
+                            <span>Budget &amp; Plans</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 3: Budget & Plans -->
+                <div id="vip-form-step-3" class="space-y-6 hidden">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Year Built (Min) *</label>
+                            <input type="number" name="Year Built" min="1850" max="2035" required data-error="Enter preferred year built." placeholder="e.g. 2015" class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Maximum Price ($) *</label>
+                            <input type="number" name="Maximum Price ($)" min="0" step="1000" required data-error="Enter maximum budget." placeholder="e.g. 950000" class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Timeline *</label>
+                            <select name="Timeline" required data-error="Please select your timeline." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select timeline...</option>
+                                <option value="Less than 1 month">Less than 1 month</option>
+                                <option value="Less than 3 months">Less than 3 months</option>
+                                <option value="Less than 6 months">Less than 6 months</option>
+                                <option value="Less than a year">Less than a year</option>
+                                <option value="Undecided">Undecided</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Home to Sell? *</label>
+                            <select name="Home to Sell?" required data-error="Select an option." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select...</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                                <option value="Undecided">Undecided</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrapper relative sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Realtor Status *</label>
+                            <select name="Realtor Status" required data-error="Select your realtor status." class="w-full bg-navy-900 border border-slate-700 rounded-xl py-3 px-4 text-white focus:outline-none focus:border-gold-500">
+                                <option value="" disabled selected>Select your realtor status...</option>
+                                <option value="I already have a realtor">I already have a realtor</option>
+                                <option value="I don't have a realtor yet">I don't have a realtor yet</option>
+                                <option value="Helping a friend">Helping a friend</option>
+                                <option value="I am a realtor">I am a realtor</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="flex space-x-3">
+                        <button type="button" onclick="goToVipStep(2)" class="w-1/3 bg-slate-800 text-slate-300 font-semibold py-4 rounded-xl hover:bg-slate-700 transition">Back</button>
+                        <button type="button" onclick="goToVipStep(4)" class="w-2/3 bg-gold-gradient text-navy-950 font-bold py-4 rounded-xl shadow-lg hover:opacity-95 transition flex items-center justify-center space-x-2">
+                            <span>Final Step: Send Me Matching Homes</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 4: Contact & Subscribe -->
+                <div id="vip-form-step-4" class="space-y-6 hidden">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Your Full Name *</label>
+                            <input type="text" name="Full Name" required data-error="Please enter your full name." placeholder="Your Name" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Email Address *</label>
+                            <input type="email" name="Email Address" required data-error="Please enter a valid email address." placeholder="yourname@domain.com" class="w-full bg-navy-900 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                    <div class="field-wrapper relative pt-1">
+                        <label class="flex items-start space-x-2.5 cursor-pointer text-xs text-slate-300 leading-snug">
+                            <input type="checkbox" name="Consent Given" value="Yes" required data-error="You must check this box to consent." class="mt-0.5 accent-amber-500 rounded">
+                            <span>I consent to being contacted regarding my inquiry and receiving VIP property alerts. *</span>
+                        </label>
+                    </div>
+
+                    <div class="flex space-x-3">
+                        <button type="button" onclick="goToVipStep(3)" class="w-1/3 bg-slate-800 text-slate-300 font-semibold py-4 rounded-xl hover:bg-slate-700 transition">Back</button>
+                        <button type="submit" id="vipSubmitBtn" class="w-2/3 bg-gold-gradient text-navy-950 font-extrabold py-4 rounded-xl shadow-xl hover:opacity-95 transition flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Send Me Matching Homes</span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Thank You Pop-Up Modal -->
+        <div id="vipThankYouModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-4">
+            <div class="bg-slate-900 border border-gold-500/40 rounded-2xl max-w-md w-full p-8 text-center shadow-2xl space-y-4">
+                <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 flex items-center justify-center mx-auto text-3xl">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Thank You!</h3>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    Your VIP Buyer Radar criteria have been received. Didier Pham will review your preferences and send matching off-market and early-access properties shortly.
+                </p>
+                <button type="button" onclick="closeVipModal()" class="w-full bg-gold-gradient text-navy-950 font-bold py-3.5 rounded-xl shadow-lg hover:opacity-95 transition">
+                    Close
+                </button>
+            </div>
+        </div>
+    </section>
+    
+  
+    <!-- BURNABY NEIGHBORHOOD INSIGHTS CARDS -->
+    <section id="neighborhoods" class="py-20 bg-slate-950 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div class="text-center space-y-3">
+                <p class="text-gold-400 font-bold text-xl uppercase tracking-widest">Burnaby Real Estate</p>
+                <h2 class="text-3xl sm:text-5xl font-bold text-white font-serif">Burnaby Neighborhood Insights</h2>
+                
+            </div>
+
+            <!-- Neighborhood Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Brentwood -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 hover:border-gold-500/40 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Brentwood Burnaby" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 right-3 bg-navy-900/90 text-gold-400 text-xs font-bold px-3 py-1 rounded-full border border-gold-500/30">North Burnaby</span>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold-400 transition">Brentwood & Willingdon</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                High-density urban hub anchored by The Amazing Brentwood, SkyTrain Millennium Line, luxury concrete towers, and rapid rental growth.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0 border-t border-slate-800/80 mt-4 text-[11px] text-slate-400 space-y-1">
+                        <p><strong class="text-slate-200">Focus:</strong> High-Rise Condos & Presales</p>
+                        <p><strong class="text-slate-200">Transit:</strong> Brentwood Town Centre Station</p>
+                    </div>
+                </div>
+
+                <!-- Metrotown -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 hover:border-gold-500/40 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="Metrotown Skyline" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 right-3 bg-navy-900/90 text-gold-400 text-xs font-bold px-3 py-1 rounded-full border border-gold-500/30">South Burnaby</span>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold-400 transition">Metrotown & Central Park</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Burnaby's official downtown center. World-class shopping, Central Park trails, Expo Line connection, and strong investor demand.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0 border-t border-slate-800/80 mt-4 text-[11px] text-slate-400 space-y-1">
+                        <p><strong class="text-slate-200">Focus:</strong> Luxury Towers & Parkside Living</p>
+                        <p><strong class="text-slate-200">Transit:</strong> Metrotown Station</p>
+                    </div>
+                </div>
+
+                <!-- Lougheed -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 hover:border-gold-500/40 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Lougheed Burnaby" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 right-3 bg-navy-900/90 text-gold-400 text-xs font-bold px-3 py-1 rounded-full border border-gold-500/30">East Burnaby</span>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold-400 transition">Lougheed & Burquitlam</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Rapidly expanding town center with dual SkyTrain access lines, master-planned developments, and attractive price-per-square-foot value.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0 border-t border-slate-800/80 mt-4 text-[11px] text-slate-400 space-y-1">
+                        <p><strong class="text-slate-200">Focus:</strong> Master-Planned Communities</p>
+                        <p><strong class="text-slate-200">Transit:</strong> Lougheed Town Centre Station</p>
+                    </div>
+                </div>
+
+                <!-- Edmonds -->
+                <div class="bg-navy-900 rounded-2xl overflow-hidden border border-slate-800 hover:border-gold-500/40 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80" alt="Edmonds Burnaby" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 right-3 bg-navy-900/90 text-gold-400 text-xs font-bold px-3 py-1 rounded-full border border-gold-500/30">South East</span>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold-400 transition">Edmonds & Highgate</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Family-friendly community featuring new Edmonds Community Centre, multi-family rowhomes, duplexes, and accessible starter homes.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0 border-t border-slate-800/80 mt-4 text-[11px] text-slate-400 space-y-1">
+                        <p><strong class="text-slate-200">Focus:</strong> Townhomes, Duplexes & Condos</p>
+                        <p><strong class="text-slate-200">Transit:</strong> Edmonds SkyTrain Station</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+
+                    <!-- What's your home worth Buttons -->
+                    <!-- Dual CTA Buttons -->
+              <div class="flex flex-row items-stretch justify-center gap-2 sm:gap-4 pt-4 w-full max-w-3xl mx-auto px-2 sm:px-0">
+    <a href="#valuation-tool" class="flex-1 min-w-0 bg-gold-gradient text-navy-950 font-bold text-xs xs:text-sm sm:text-base md:text-lg px-3 py-3 sm:px-6 md:px-8 sm:py-4 rounded-xl shadow-2xl hover:scale-105 transition transform flex items-center justify-center gap-1.5 sm:gap-3 group text-center leading-tight">
+        <i class="fa-solid fa-calculator text-navy-900 shrink-0"></i>
+        <span>What's Your Home Worth?</span>
+        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition shrink-0 hidden sm:inline-block"></i>
+    </a>
+    <button type="button" onclick="document.getElementById('vip-radar-tool').scrollIntoView({ behavior: 'smooth', block: 'center' })" class="flex-1 min-w-0 bg-navy-800/80 hover:bg-navy-800 text-white font-semibold text-xs xs:text-sm sm:text-base md:text-lg px-3 py-3 sm:px-6 md:px-8 sm:py-4 rounded-xl border border-slate-700 hover:border-gold-500/50 backdrop-blur-md transition flex items-center justify-center gap-1.5 sm:gap-3 text-center leading-tight">
+        <i class="fa-solid fa-key text-gold-500 shrink-0"></i>
+        <span>Browse Burnaby Homes &amp; More</span>
+    </button>
+</div>
+            
+
+    <!-- CONTACT & CONSULTATION SECTION -->
+    <section id="contact" class="py-20 bg-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="text-center space-y-3">
+                <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Connect Directly</span>
+                <h2 class="text-3xl sm:text-5xl font-bold text-white font-serif">Start Your Burnaby Property Strategy</h2>
+                <p class="text-slate-400 text-sm sm:text-base max-w-xl mx-auto">
+                    Have questions about the market or planning a move? Reach out to Didier Pham for personalized real estate advice.
+                </p>
+            </div>
+
+            <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-10 shadow-2xl">
+                <form id="contactForm" novalidate class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase mb-1">Full Name *</label>
+                            <input type="text" name="Full Name" required data-error="Please enter your full name." placeholder="Your Full Name" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-white text-sm focus:outline-none focus:border-gold-500">
+                        </div>
+                        <div class="field-wrapper relative">
+                            <label class="block text-xs font-bold text-slate-300 uppercase mb-1">Phone Number *</label>
+                            <input type="tel" name="Phone Number" required data-error="Please enter your phone number." placeholder="(672) 380-3347" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-white text-sm focus:outline-none focus:border-gold-500">
+                        </div>
+                    </div>
+
+                    <div class="field-wrapper relative">
+                        <label class="block text-xs font-bold text-slate-300 uppercase mb-1">Email Address *</label>
+                        <input type="email" name="Email Address" required data-error="Please enter a valid email address." placeholder="yourname@domain.com" class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-white text-sm focus:outline-none focus:border-gold-500">
+                    </div>
+
+                    <div class="field-wrapper relative">
+                        <label class="block text-xs font-bold text-slate-300 uppercase mb-1">How Can Didier Help You? *</label>
+                        <textarea name="Message" rows="3" required data-error="Please share how Didier can help you." placeholder="I'm looking to buy in Brentwood / Interested in selling my condo / Presale questions..." class="w-full bg-navy-950 border border-slate-700 rounded-lg p-3 text-white text-sm focus:outline-none focus:border-gold-500"></textarea>
+                    </div>
+
+                    <div class="field-wrapper relative pt-1">
+                        <label class="flex items-start space-x-2.5 cursor-pointer text-xs text-slate-300 leading-snug">
+                            <input type="checkbox" id="consentCheckbox" name="Consent Given" value="Yes" required data-error="You must check this box to consent." class="mt-0.5 accent-amber-500 rounded">
+                            <span>I consent to being contacted regarding my inquiry *</span>
+                        </label>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 md:block">
+    <button type="submit" id="contactSubmitBtn" class="flex-1 min-w-0 md:w-full bg-gold-gradient text-navy-950 font-bold py-2.5 px-2 text-xs sm:text-sm md:py-4 md:px-4 md:text-base rounded-xl shadow-lg hover:opacity-95 transition flex items-center justify-center gap-1.5 md:space-x-2">
+        <i class="fa-solid fa-paper-plane shrink-0"></i>
+        <span class="truncate">Send</span>
+    </button>
+
+    <span class="md:hidden text-xs font-semibold text-slate-400 uppercase shrink-0">Or</span>
+
+    <a href="tel:6723803347" class="flex-1 min-w-0 md:hidden bg-gold-gradient text-navy-950 font-bold py-2.5 px-2 text-xs sm:text-sm rounded-xl shadow-lg hover:shadow-gold-500/20 transition flex items-center justify-center gap-1.5">
+        <i class="fa-solid fa-phone text-[11px] shrink-0"></i>
+        <span class="truncate">Call</span>
+    </a>
+</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+        <!-- Contact Thank You Pop-Up Modal -->
+        <div id="contactThankYouModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-4">
+            <div class="bg-slate-900 border border-gold-500/40 rounded-2xl max-w-md w-full p-8 text-center shadow-2xl space-y-4">
+                <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 flex items-center justify-center mx-auto text-3xl">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Message Sent!</h3>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    Thank you, <span id="contact-modal-name" class="text-gold-400 font-bold"></span>! Your inquiry has been received, and Didier Pham will reach out to you shortly.
+                </p>
+                <button type="button" onclick="closeContactModal()" class="w-full bg-gold-gradient text-navy-950 font-bold py-3.5 rounded-xl shadow-lg hover:opacity-95 transition">
+                    Close
+                </button>
+            </div>
+        </div>
+
+       
+        <!-- FOOTER -->
+        <footer class="bg-navy-950 border-t border-slate-900 text-slate-400 py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-8">
+    <div class="space-y-3 md:max-w-xs">
+        <h3 class="text-2xl font-bold text-white font-serif">DIDIER PHAM</h3>
+        <p class="text-xs text-gold-400 font-semibold uppercase tracking-wider">Burnaby Realtor® &bull; Ben D'Ovidio Group</p>
+        <p class="text-xs text-slate-400 leading-relaxed">
+            Dedicated real estate representation across Burnaby and Greater Vancouver with Sutton Centre Realty.
+        </p>
+    </div>
+
+    <div class="space-y-2">
+        <p class="text-xs font-bold text-white uppercase tracking-wider">Office & Brokerage</p>
+        <p class="text-xs font-semibold text-slate-200">Sutton Centre Realty</p>
+        <p class="text-xs text-slate-400">3010 Boundary Road</p>
+        <p class="text-xs text-slate-400">Burnaby, BC V5M 4A1</p>
+        <p class="text-xs text-slate-400 pt-1"><i class="fa-solid fa-phone text-gold-400 mr-1"></i> (672) 380-3347</p>
+        <p class="text-xs text-gold-400 pt-1"><i class="fa-solid fa-users mr-1"></i> Ben D'Ovidio Group</p>
+    </div>
+
+    <div class="space-y-2">
+        <p class="text-xs font-bold text-white uppercase tracking-wider">Navigation</p>
+        <ul class="space-y-1.5 text-xs">
+            <li><a href="#home" class="hover:text-gold-400 transition">Home</a></li>
+            <li><a href="#valuation-tool" class="hover:text-gold-400 transition">Free Home Evaluation</a></li>
+            <li><a href="#about" class="hover:text-gold-400 transition">About Didier</a></li>
+            <li><a href="#neighborhoods" class="hover:text-gold-400 transition">Burnaby Neighborhoods</a></li>
+        </ul>
+    </div>
+     
+    <div class="space-y-2">
+        <img 
+            src="https://drive.google.com/thumbnail?id=1PwJKpQ6-CR8LigynhvnNlbSxKWXKbdQH&sz=w1000" 
+            alt="Didier Pham Burnaby Real Estate Agent" 
+            class="inline-block h-16 sm:h-20 w-auto object-contain shrink-0"
+            referrerpolicy="no-referrer"
+        >
+    </div>
+</div>
+
+                <div class="pt-8 border-t border-slate-900 text-[11px] text-slate-500 space-y-2">
+                    <p>
+                        Disclaimer: This website is represented by Didier Pham, Licensed REALTOR® with Sutton Centre Realty and member of the Ben D'Ovidio Group. Not intended to solicit properties currently listed for sale or buyers under exclusive representation contracts.
+                    </p>
+                    <p>&copy; <span id="currentYear"></span> Didier Pham Burnaby Real Estate Agent & Ben D'Ovidio Group. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+        <!-- Form Script with AJAX and Validation FOR VALUATION -->
+        <script>
+            function goToStep(targetStep) {
+                const steps = [1, 2, 3];
+                const currentStep = steps.find(s => !document.getElementById(`form-step-${s}`).classList.contains('hidden'));
+                
+                if (targetStep > currentStep) {
+                    if (!validateValuationStep(currentStep)) return;
+                }
+
+                steps.forEach(s => {
+                    document.getElementById(`form-step-${s}`).classList.add('hidden');
+                });
+                document.getElementById(`form-step-${targetStep}`).classList.remove('hidden');
+
+                steps.forEach(i => {
+                    const ind = document.getElementById(`step-indicator-${i}`);
+                    const num = document.getElementById(`step-num-${i}`);
+                    if (i === targetStep) {
+                        ind.className = "flex items-center space-x-2 text-gold-400 font-bold text-xs sm:text-sm";
+                        num.className = "w-7 h-7 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs font-bold shrink-0";
+                    } else {
+                        ind.className = "flex items-center space-x-2 text-slate-500 font-medium text-xs sm:text-sm";
+                        num.className = "w-7 h-7 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0";
+                    }
+                });
+            }
+
+            function showFieldError(element, message) {
+                const wrapper = element.closest(".field-wrapper");
+                if (!wrapper) return;
+                element.classList.add("border-red-500", "ring-2", "ring-red-500/40");
+                element.classList.remove("border-slate-700");
+                let badge = wrapper.querySelector(".error-popup-badge");
+                if (!badge) {
+                    badge = document.createElement("div");
+                    badge.className = "error-popup-badge mt-1.5 inline-flex items-center space-x-1.5 bg-red-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-md shadow-lg animate-bounce";
+                    badge.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i><span>${message}</span>`;
+                    wrapper.appendChild(badge);
+                }
+            }
+
+            function clearFieldError(element) {
+                const wrapper = element.closest(".field-wrapper");
+                if (!wrapper) return;
+                element.classList.remove("border-red-500", "ring-2", "ring-red-500/40");
+                element.classList.add("border-slate-700");
+                const badge = wrapper.querySelector(".error-popup-badge");
+                if (badge) badge.remove();
+            }
+
+            function validateValuationStep(stepNumber) {
+                const stepContainer = document.getElementById(`form-step-${stepNumber}`);
+                let isValid = true;
+                let firstInvalid = null;
+
+                stepContainer.querySelectorAll("[required]").forEach(field => {
+                    let fieldValid = true;
+                    if (field.type === "email") {
+                        fieldValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim());
+                    } else {
+                        fieldValid = field.value.trim() !== "";
+                    }
+
+                    if (!fieldValid) {
+                        isValid = false;
+                        showFieldError(field, field.getAttribute("data-error") || "This field is required.");
+                        if (!firstInvalid) firstInvalid = field;
+                    }
+                });
+
+                if (!isValid && firstInvalid) {
+                    firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+                }
+                return isValid;
+            }
+
+            document.addEventListener("DOMContentLoaded", () => {
+                const form = document.getElementById("valuationForm");
+
+                form.querySelectorAll("input, select").forEach(el => {
+                    el.addEventListener("input", () => clearFieldError(el));
+                    el.addEventListener("change", () => clearFieldError(el));
+                });
+
+                form.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+                    if (!validateValuationStep(3)) return;
+
+                    const submitBtn = document.getElementById("valuationSubmitBtn");
+                    const originalBtnText = submitBtn.innerHTML;
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Sending Request...</span>`;
+
+                    const formData = new FormData(form);
+                    const addressVal = document.getElementById('propAddress').value;
+                    const nameVal = document.getElementById('clientName').value;
+
+                    const payload = {
+                        _subject: `New Home Evaluation Request - ${addressVal}`,
+                        _template: "table",
+                        _captcha: "false"
+                    };
+
+                    for (const [key, value] of formData.entries()) {
+                        payload[key] = value;
+                    }
+
+                    try {
+                        const response = await fetch("https://formsubmit.co/ajax/didiertinpham@gmail.com", {
+                            method: "POST",
+                            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                            body: JSON.stringify(payload)
+                        });
+
+                        if (response.ok) {
+                            // Populate success modal fields
+                            document.getElementById('modal-client-name').textContent = nameVal;
+                            document.getElementById('modal-client-address').textContent = addressVal;
+
+                            const modal = document.getElementById("evaluationModal");
+                            modal.classList.remove("hidden");
+                            modal.classList.add("flex");
+
+                            form.reset();
+                            goToStep(1);
+                        } else {
+                            alert("Unable to send right now. Please try again.");
+                        }
+                    } catch (err) {
+                        console.error("Submission error:", err);
+                        alert("Network error. Please check your connection.");
+                    } finally {
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnText;
+                    }
+                });
+            });
+
+            function closeEvaluationModal() {
+                const modal = document.getElementById("evaluationModal");
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+            }
+
+
+            function validateValuationStep(stepNumber) {
+                const stepContainer = document.getElementById(`form-step-${stepNumber}`);
+                let isValid = true;
+                let firstInvalid = null;
+
+                stepContainer.querySelectorAll("[required]").forEach(field => {
+                    let fieldValid = true;
+                    if (field.type === "checkbox") {
+                        fieldValid = field.checked;
+                    } else if (field.type === "email") {
+                        fieldValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim());
+                    } else {
+                        fieldValid = field.value.trim() !== "";
+                    }
+
+                    if (!fieldValid) {
+                        isValid = false;
+                        showFieldError(field, field.getAttribute("data-error") || "This field is required.");
+                        if (!firstInvalid) firstInvalid = field;
+                    }
+                });
+
+                if (!isValid && firstInvalid) {
+                    firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+                }
+                return isValid;
+            }
+        </script>
+
+        <script>
+            // 4-Step Navigation + Per-Step Validation CUSTOM BUYER SEARCH
+            function goToVipStep(targetStep) {
+                const steps = [1, 2, 3, 4];
+                const currentStep = steps.find(s => !document.getElementById(`vip-form-step-${s}`).classList.contains('hidden'));
+                
+                // Validate current step only when moving forward
+                if (targetStep > currentStep) {
+                    if (!validateVipStep(currentStep)) return;
+                }
+
+                steps.forEach(s => {
+                    document.getElementById(`vip-form-step-${s}`).classList.add('hidden');
+                });
+                document.getElementById(`vip-form-step-${targetStep}`).classList.remove('hidden');
+
+                steps.forEach(i => {
+                    const ind = document.getElementById(`vip-step-indicator-${i}`);
+                    const num = document.getElementById(`vip-step-num-${i}`);
+                    if (i === targetStep) {
+                        ind.className = "flex items-center space-x-2 text-gold-400 font-bold text-xs sm:text-sm";
+                        num.className = "w-7 h-7 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs font-bold shrink-0";
+                    } else {
+                        ind.className = "flex items-center space-x-2 text-slate-500 font-medium text-xs sm:text-sm";
+                        num.className = "w-7 h-7 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center text-xs font-bold shrink-0";
+                    }
+                });
+            }
+
+            function showVipFieldError(element, message) {
+                const wrapper = element.closest(".field-wrapper");
+                if (!wrapper) return;
+                element.classList.add("border-red-500", "ring-2", "ring-red-500/40");
+                element.classList.remove("border-slate-700");
+                let badge = wrapper.querySelector(".error-popup-badge");
+                if (!badge) {
+                    badge = document.createElement("div");
+                    badge.className = "error-popup-badge mt-1.5 inline-flex items-center space-x-1.5 bg-red-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-md shadow-lg animate-bounce";
+                    badge.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i><span>${message}</span>`;
+                    wrapper.appendChild(badge);
+                }
+            }
+
+            function clearVipFieldError(element) {
+                const wrapper = element.closest(".field-wrapper");
+                if (!wrapper) return;
+                element.classList.remove("border-red-500", "ring-2", "ring-red-500/40");
+                element.classList.add("border-slate-700");
+                const badge = wrapper.querySelector(".error-popup-badge");
+                if (badge) badge.remove();
+            }
+
+            function validateVipStep(stepNumber) {
+                const stepContainer = document.getElementById(`vip-form-step-${stepNumber}`);
+                let isValid = true;
+                let firstInvalid = null;
+
+                // Step 1 special check: at least 1 area checkbox
+                if (stepNumber === 1) {
+                    const areaGroup = document.getElementById("area-checkbox-group");
+                    const checkedAreas = stepContainer.querySelectorAll(".area-cb:checked");
+                    if (checkedAreas.length === 0) {
+                        isValid = false;
+                        showVipFieldError(areaGroup, areaGroup.getAttribute("data-required-group"));
+                        if (!firstInvalid) firstInvalid = areaGroup;
+                    }
+                }
+
+                // Validate all required inputs/selects inside this step
+                stepContainer.querySelectorAll("[required]").forEach(field => {
+                    let fieldValid = true;
+                    if (field.type === "checkbox") {
+                        fieldValid = field.checked;
+                    } else if (field.type === "email") {
+                        fieldValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim());
+                    } else {
+                        fieldValid = field.value.trim() !== "";
+                    }
+
+                    if (!fieldValid) {
+                        isValid = false;
+                        showVipFieldError(field, field.getAttribute("data-error") || "This field is required.");
+                        if (!firstInvalid) firstInvalid = field;
+                    }
+                });
+
+                if (!isValid && firstInvalid) {
+                    firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+                }
+                return isValid;
+            }
+
+            document.addEventListener("DOMContentLoaded", () => {
+                const form = document.getElementById("vipRadarForm");
+                const areaCheckboxes = form.querySelectorAll(".area-cb");
+                const areaCounter = document.getElementById("area-counter");
+                const areaGroup = document.getElementById("area-checkbox-group");
+
+                // Enforce max 4 areas
+                areaCheckboxes.forEach(cb => {
+                    cb.addEventListener("change", () => {
+                        const checkedCount = form.querySelectorAll(".area-cb:checked").length;
+                        areaCounter.textContent = `${checkedCount} / 4 selected`;
+                        areaCheckboxes.forEach(box => {
+                            if (!box.checked) box.disabled = checkedCount >= 4;
+                        });
+                        if (checkedCount > 0) clearVipFieldError(areaGroup);
+                    });
+                });
+
+                // Clear warning badges as user answers fields
+                form.querySelectorAll("input, select").forEach(el => {
+                    el.addEventListener("input", () => clearVipFieldError(el));
+                    el.addEventListener("change", () => clearVipFieldError(el));
+                });
+
+                // Final Submit on Step 4
+                form.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+                    if (!validateVipStep(4)) return;
+
+                    const submitBtn = document.getElementById("vipSubmitBtn");
+                    const originalBtnText = submitBtn.innerHTML;
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Sending...</span>`;
+
+                    const formData = new FormData(form);
+                    const payload = {
+                        _subject: `New VIP Buyer Radar Lead - ${formData.get("Full Name")}`,
+                        _template: "table",
+                        _captcha: "false"
+                    };
+
+                    for (const [key, value] of formData.entries()) {
+                        payload[key] = payload[key] ? `${payload[key]}, ${value}` : value;
+                    }
+
+                    try {
+                        const response = await fetch("https://formsubmit.co/ajax/didiertinpham@gmail.com", {
+                            method: "POST",
+                            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                            body: JSON.stringify(payload)
+                        });
+
+                        if (response.ok) {
+                            const modal = document.getElementById("vipThankYouModal");
+                            modal.classList.remove("hidden");
+                            modal.classList.add("flex");
+
+                            form.reset();
+                            areaCounter.textContent = "0 / 4 selected";
+                            areaCheckboxes.forEach(box => box.disabled = false);
+                            goToVipStep(1);
+                        } else {
+                            alert("Unable to send right now. Please try again.");
+                        }
+                    } catch (err) {
+                        console.error("Submission error:", err);
+                        alert("Network error. Please check your connection.");
+                    } finally {
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnText;
+                    }
+                });
+            });
+
+            function closeVipModal() {
+                const modal = document.getElementById("vipThankYouModal");
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+            }
+        </script>
+    
+        <!-- CONTACT FORM NO EMPTY FIELDS VALIDATION -->
+        <script>
+            function showContactFieldError(element, message) {
+                const wrapper = element.closest(".field-wrapper");
+                if (!wrapper) return;
+                element.classList.add("border-red-500", "ring-2", "ring-red-500/40");
+                element.classList.remove("border-slate-700");
+                let badge = wrapper.querySelector(".error-popup-badge");
+                if (!badge) {
+                    badge = document.createElement("div");
+                    badge.className = "error-popup-badge mt-1.5 inline-flex items-center space-x-1.5 bg-red-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-md shadow-lg animate-bounce";
+                    badge.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i><span>${message}</span>`;
+                    wrapper.appendChild(badge);
+                }
+            }
+
+            function clearContactFieldError(element) {
+                const wrapper = element.closest(".field-wrapper");
+                if (!wrapper) return;
+                element.classList.remove("border-red-500", "ring-2", "ring-red-500/40");
+                element.classList.add("border-slate-700");
+                const badge = wrapper.querySelector(".error-popup-badge");
+                if (badge) badge.remove();
+            }
+
+            function validateContactForm(form) {
+                let isValid = true;
+                let firstInvalid = null;
+
+                form.querySelectorAll("[required]").forEach(field => {
+                    let fieldValid = true;
+                    if (field.type === "checkbox") {
+                        fieldValid = field.checked;
+                    } else if (field.type === "email") {
+                        fieldValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim());
+                    } else {
+                        fieldValid = field.value.trim() !== "";
+                    }
+
+                    if (!fieldValid) {
+                        isValid = false;
+                        showContactFieldError(field, field.getAttribute("data-error") || "This field is required.");
+                        if (!firstInvalid) firstInvalid = field;
+                    }
+                });
+
+                if (!isValid && firstInvalid) {
+                    firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+                }
+                return isValid;
+            }
+
+            document.addEventListener("DOMContentLoaded", () => {
+                const contactForm = document.getElementById("contactForm");
+                if (!contactForm) return;
+
+                // Clear red error popup as soon as user types or checks box
+                contactForm.querySelectorAll("input, textarea").forEach(el => {
+                    el.addEventListener("input", () => clearContactFieldError(el));
+                    el.addEventListener("change", () => clearContactFieldError(el));
+                });
+
+                contactForm.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+                    if (!validateContactForm(contactForm)) return;
+
+                    const submitBtn = document.getElementById("contactSubmitBtn");
+                    const originalBtnText = submitBtn.innerHTML;
+
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Sending...</span>`;
+
+                    const formData = new FormData(contactForm);
+                    let summaryDetails = "";
+                    let clientName = "Website Visitor";
+                    let clientEmail = "";
+                    let clientPhone = "";
+
+                    formData.forEach((value, key) => {
+                        if (!value) return;
+                        if (key.toLowerCase().includes("name")) clientName = value;
+                        if (key.toLowerCase().includes("email")) clientEmail = value;
+                        if (key.toLowerCase().includes("phone")) clientPhone = value;
+
+                        summaryDetails += `• ${key.replace(/_/g, " ").toUpperCase()}: ${value}\n`;
+                    });
+
+                    const templateParams = {
+                        name: clientName,
+                        email: clientEmail,
+                        phone: clientPhone,
+                        message: summaryDetails
+                    };
+
+                    emailjs.send("service_vi5f25e", "template_objxmva", templateParams)
+                        .then(function(response) {
+                            document.getElementById("contact-modal-name").textContent = clientName;
+                            const modal = document.getElementById("contactThankYouModal");
+                            modal.classList.remove("hidden");
+                            modal.classList.add("flex");
+
+                            contactForm.reset();
+                        }, function(error) {
+                            console.error("EmailJS Error:", error);
+                            alert("Oops! Something went wrong. Please try again.");
+                        })
+                        .finally(() => {
+                            submitBtn.disabled = false;
+                            submitBtn.innerHTML = originalBtnText;
+                        });
+                });
+            });
+
+            function closeContactModal() {
+                const modal = document.getElementById("contactThankYouModal");
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+            }
+        </script>
+
+        <!-- SENDS EMAILS -->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+        
+        <script type="text/javascript">
+            (function() {
+                emailjs.init({
+                publicKey: "LL1OPoyb4KpIpjmYI",
+                });
+            })();
+
+            // Attach listeners to all your form submissions
+            document.addEventListener("DOMContentLoaded", function() {
+                // Select all forms on the page
+                const forms = document.querySelectorAll("form");
+
+                forms.forEach(form => {
+                form.addEventListener("submit", function(event) {
+                    event.preventDefault();
+
+                    // === PUT IT RIGHT HERE ===
+                    if (form.id === "contactForm" && typeof validateContactForm === "function") {
+                        if (!validateContactForm(form)) return; // Stops EmailJS if validation fails
+                    }
+                    // =========================
+
+                    // Automatically harvest all fields from the submitted form
+                    const formData = new FormData(form);
+                    let summaryDetails = "";
+                    let userName = "Website Visitor";
+                    let userEmail = "";
+                    let userPhone = "";
+
+                    // Loop through every field entered by the user
+                    formData.forEach((value, key) => {
+                    if (!value) return; // Skip empty fields
+
+                    // Capture core contact fields for standard variables
+                    if (key.includes("name")) userName = value;
+                    if (key.includes("email")) userEmail = value;
+                    if (key.includes("phone")) userPhone = value;
+
+                    // Format everything else into a clean readable summary list
+                    summaryDetails += `• ${key.replace(/_/g, " ").toUpperCase()}: ${value}\n`;
+                    });
+
+                    // Prepare parameters for your EmailJS template
+                    const templateParams = {
+                    name: userName,
+                    email: userEmail,
+                    phone: userPhone,
+                    message: summaryDetails // Dumps all harvested form options directly into your template
+                    };
+
+                    // Send via EmailJS
+                    emailjs.send("service_vi5f25e", "template_objxmva", templateParams)
+                    .then(function(response) {
+                        alert("Thank you! Your request has been sent successfully.");
+                        form.reset();
+                    }, function(error) {
+                        alert("Oops! Something went wrong. Please try again or call us directly.");
+                        console.error("EmailJS Error:", error);
+                    });
+                });
+                });
+            });
+        </script>
+</body>
+</html>
