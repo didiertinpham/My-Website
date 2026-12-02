@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="Work with Didier Pham of the Ben D'Ovidio Group at Sutton Centre Realty. Explore condos, half-duplexes, and home buying or selling across Burnaby and Greater Vancouver" content="width=device-width, initial-scale=1.0">
-    <title>Didier Pham | Burnaby Real Estate</title>
+    <title>Didier Pham | Burnaby Real Estate Agent</title>
     <!-- Tailwind CSS CDN -->
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts -->
@@ -46,44 +46,81 @@
 
     <!-- MAIN NAVIGATION MENU-->
     <nav class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
+    <style>
+        .dp-nav-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 80px;
+        }
+        .dp-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+        .dp-menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .dp-menu a {
+            color: #cbd5e1;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: color 0.2s ease;
+        }
+        .dp-menu a:hover {
+            color: #fbbf24;
+        }
+        @media (max-width: 767px) {
+            .dp-menu {
+                display: none;
+            }
+        }
+    </style>
 
-                <!-- Brand Logos -->
-                <a href="#" class="flex items-center space-x-3 md:space-x-4">
-                    <div class="flex flex-col">
-                        <span class="text-lg md:text-2xl font-bold tracking-tight text-white font-serif">Didier Pham</span>
-                        <span class="text-xs md:text-base text-gold-500 font-medium">Burnaby Realtor®</span>                    
-                    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20 dp-nav-row">
 
-                        <div class="h-8 w-[2px] bg-slate-600 hidden sm:block"></div>
-                        <img src="https://lh3.googleusercontent.com/d/1y0Hwqczn4IFcwc0gSQViZ6xSBxdU8Cm_"
-                        alt="Didier Pham Burnaby Real Estate Agent"
-                        width="112"
-                        height="112"
-                        class="inline-block h-14 sm:h-16 w-auto object-contain shrink-0"/>                 
-                </a>
-
-                <!-- MENU Links -->
-                <div class="hidden md:flex items-center space-x-7 text-sm font-medium">
-                    <a href="#home" class="text-slate-300 hover:text-gold-400 transition">Home</a>
-                    <a href="#valuation-tool" class="text-slate-300 hover:text-gold-400 transition">Property Search</a>
-                    <a href="#about" class="text-slate-300 hover:text-gold-400 transition">About Didier</a>
-                    <a href="#neighborhoods" class="text-slate-300 hover:text-gold-400 transition">Burnaby Insights</a>
+            <!-- Brand Logos -->
+            <a href="#" class="flex items-center space-x-3 md:space-x-4 dp-brand">
+                <div class="flex flex-col">
+                    <span class="text-lg md:text-2xl font-bold tracking-tight text-white font-serif">Didier Pham</span>
+                    <span class="text-xs md:text-base text-gold-500 font-medium">Burnaby Realtor®</span>
                 </div>
-                    
-                <a href="#contact" class="bg-gold-gradient text-navy-950 font-bold px-3 py-1.5 lg:px-4 lg:py-2 xl:px-5 xl:py-2.5 text-xs lg:text-sm xl:text-base rounded-lg shadow-lg hover:shadow-gold-500/20 transition flex items-center gap-1.5 lg:gap-2 whitespace-nowrap shrink-0">
-                    <i class="fa-solid fa-phone text-[11px] lg:text-xs xl:text-sm"></i>
-                    <span>CONTACT DIDIER</span>
-                </a>
-                <!-- Mobile Menu Button -->
+
+                <div class="h-8 w-[2px] bg-slate-600 hidden sm:block"></div>
+                <img src="https://lh3.googleusercontent.com/d/1y0Hwqczn4IFcwc0gSQViZ6xSBxdU8Cm_"
+                     alt="Didier Pham Burnaby Real Estate Agent"
+                     width="112"
+                     height="112"
+                     class="inline-block h-14 sm:h-16 w-auto object-contain shrink-0" />
+            </a>
+
+            <!-- MENU Links -->
+            <div class="hidden md:flex items-center space-x-7 text-sm font-medium dp-menu">
+                <a href="#home" class="text-slate-300 hover:text-gold-400 transition">Home</a>
+                <a href="#valuation-tool" class="text-slate-300 hover:text-gold-400 transition">Property Search</a>
+                <a href="#about" class="text-slate-300 hover:text-gold-400 transition">About Didier</a>
+                <a href="#neighborhoods" class="text-slate-300 hover:text-gold-400 transition">Burnaby Insights</a>
             </div>
+
+            <a href="#contact" class="bg-gold-gradient text-navy-950 font-bold px-3 py-1.5 lg:px-4 lg:py-2 xl:px-5 xl:py-2.5 text-xs lg:text-sm xl:text-base rounded-lg shadow-lg hover:shadow-gold-500/20 transition flex items-center gap-1.5 lg:gap-2 whitespace-nowrap shrink-0">
+                <i class="fa-solid fa-phone text-[11px] lg:text-xs xl:text-sm"></i>
+                <span>CONTACT DIDIER</span>
+            </a>
+            <!-- Mobile Menu Button -->
         </div>
+    </div>
 
-        <!-- Mobile Dropdown -->
-        
-    </nav>
+    <!-- Mobile Dropdown -->
 
+</nav>
     <!-- HERO SECTION -->
     <section id="home" class="relative flex items-center justify-center py-10 sm:py-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <!-- Background Image with Overlay -->
