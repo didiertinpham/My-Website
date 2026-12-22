@@ -302,3 +302,10 @@ a { color: inherit; text-decoration: inherit; }
   .lg\:text-7xl { font-size: 4.5rem; line-height: 1; }
   .lg\:text-8xl { font-size: 6rem; line-height: 1; }
 }
+
+main { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
+main > section + section { margin-top: 32px; }
+section { padding: 24px; }
+h1, h2, h3 { margin-bottom: 10px; }
+p + p { margin-top: 12px; }
+.grid { gap: 20px; }
