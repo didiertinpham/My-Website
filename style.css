@@ -309,3 +309,11 @@ section { padding: 24px; }
 h1, h2, h3 { margin-bottom: 10px; }
 p + p { margin-top: 12px; }
 .grid { gap: 20px; }
+
+/* Fluid top navbar spacing */
+nav .flex.items-center.justify-between.h-20 {
+  gap: clamp(12px, 2vw, 24px);
+}
+nav .hidden.md\:flex.items-center.space-x-7 {
+  gap: clamp(14px, 2.5vw, 36px);
+}
