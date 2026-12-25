@@ -1608,10 +1608,6 @@
             })();
 
             // Attach listeners to all your form submissions
-            document.addEventListener("DOMContentLoaded", function() {
-                // Select all forms on the page
-                const forms = document.querySelectorAll("#vipRadarForm");
-
                 forms.forEach(form => {
                 form.addEventListener("submit", function(event) {
                     event.preventDefault();
