@@ -15,46 +15,6 @@
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  "name": "Didier Pham",
-  "alternateName": "Didier Tin Pham",
-  "url": "https://didierpham.com",
-  "telephone": "+1-672-380-3347",
-  "email": "didiertinpham@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3010 Boundary Road",
-    "addressLocality": "Burnaby",
-    "addressRegion": "BC",
-    "postalCode": "V5M 4A1",
-    "addressCountry": "CA"
-  },
-  "areaServed": [
-    { "@type": "Place", "name": "Burnaby South, BC" },
-    { "@type": "Place", "name": "Metrotown, Burnaby, BC" },
-    { "@type": "Place", "name": "Central Park, Burnaby, BC" },
-    { "@type": "Place", "name": "New Westminster, BC" },
-    { "@type": "Place", "name": "East Vancouver, BC" },
-    { "@type": "Place", "name": "Brentwood, Burnaby, BC" },
-    { "@type": "Place", "name": "Edmonds, Burnaby, BC" }
-  ],
-  "memberOf": {
-    "@type": "Organization",
-    "name": "Ben D'Ovidio Group"
-  },
-  "parentOrganization": {
-    "@type": "Organization",
-    "name": "Sutton Centre Realty"
-  },
-  "sameAs": [
-    "https://www.instagram.com/didierphamrealestate/"
-  ]
-}
-</script>
-    
     <style>
         .gold-gradient-text {
             background: linear-gradient(135deg, #f39c12, #f1c40f, #d4af37);
@@ -74,46 +34,73 @@
         }
 
         #custom-property-search {
-  scroll-margin-top: 104px;
-}
+          scroll-margin-top: 104px;
+        }
     </style>
 
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  "name": "Didier Pham - Burnaby & Greater Vancouver REALTOR®",
-  "alternateName": "Didier Tin Pham",
-  "url": "https://www.didierpham.com/",
-  "logo": "https://www.didierpham.com/Didier%20Pham%20Burnaby%20Real%20Estate%20Agent.webp",
-  "image": "https://www.didierpham.com/Didier%20Pham%20Burnaby%20Real%20Estate%20Agent.webp",
-  "telephone": "+1-672-380-3347",
-  "description": "Licensed REALTOR® with the Ben D'Ovidio Group at Sutton Centre Realty helping buyers and sellers in Burnaby, New Westminster, and East Vancouver.",
-  "memberOf": {
-    "@type": "RealEstateAgent",
-    "name": "Ben D'Ovidio Group - Sutton Centre Realty"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Burnaby",
-    "addressRegion": "BC",
-    "addressCountry": "CA"
-  },
-  "areaServed": [
-    { "@type": "City", "name": "Burnaby" },
-    { "@type": "Neighborhood", "name": "Metrotown, Burnaby" },
-    { "@type": "Neighborhood", "name": "Central Park, Burnaby" },
-    { "@type": "Neighborhood", "name": "Brentwood, Burnaby" },
-    { "@type": "Neighborhood", "name": "Lougheed, Burnaby" },
-    { "@type": "Neighborhood", "name": "Edmonds, Burnaby" },
-    { "@type": "City", "name": "New Westminster" },
-    { "@type": "Neighborhood", "name": "East Vancouver" }
-  ],
-  "sameAs": [
-    "https://www.instagram.com/didierphamrealestate/"
-  ]
-}
-</script>
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://www.didierpham.com/#brokerage",
+              "name": "Sutton Centre Realty",
+              "department": {
+                "@type": "Organization",
+                "@id": "https://www.didierpham.com/#team",
+                "name": "Ben D'Ovidio Group"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "3010 Boundary Road",
+                "addressLocality": "Burnaby",
+                "addressRegion": "BC",
+                "postalCode": "V5M 4A1",
+                "addressCountry": "CA"
+              }
+            },
+            {
+              "@type": "RealEstateAgent",
+              "@id": "https://www.didierpham.com/#didier-pham",
+              "name": "Didier Pham",
+              "alternateName": "Didier Tin Pham",
+              "description": "Licensed REALTOR® with the Ben D'Ovidio Group at Sutton Centre Realty helping buyers and sellers in Burnaby, New Westminster, and East Vancouver.",
+              "url": "https://www.didierpham.com/",
+              "logo": "https://www.didierpham.com/Didier%20Pham%20Burnaby%20Real%20Estate%20Agent.webp",
+              "image": "https://www.didierpham.com/Didier%20Pham%20Burnaby%20Real%20Estate%20Agent.webp",
+              "telephone": "+1-672-380-3347",
+              "email": "didiertinpham@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "3010 Boundary Road",
+                "addressLocality": "Burnaby",
+                "addressRegion": "BC",
+                "postalCode": "V5M 4A1",
+                "addressCountry": "CA"
+              },
+              "areaServed": [
+                { "@type": "City", "name": "Burnaby, BC" },
+                { "@type": "Place", "name": "Burnaby South, BC" },
+                { "@type": "Place", "name": "Metrotown, Burnaby, BC" },
+                { "@type": "Place", "name": "Central Park, Burnaby, BC" },
+                { "@type": "Place", "name": "Brentwood, Burnaby, BC" },
+                { "@type": "Place", "name": "Lougheed, Burnaby, BC" },
+                { "@type": "Place", "name": "Edmonds, Burnaby, BC" },
+                { "@type": "City", "name": "New Westminster, BC" },
+                { "@type": "Place", "name": "East Vancouver, BC" }
+              ],
+              "memberOf": { "@id": "https://www.didierpham.com/#team" },
+              "parentOrganization": { "@id": "https://www.didierpham.com/#brokerage" },
+              "sameAs": [
+                "https://maps.google.com/maps?cid=12568496147924108370",
+                "https://www.instagram.com/didierpham.realestate/"
+              ]
+            }
+          ]
+        }
+    </script>
+    
 </head>
 <body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-gold-500 selection:text-navy-900">
 
